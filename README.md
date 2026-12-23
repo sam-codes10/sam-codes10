@@ -17,7 +17,7 @@ I enjoy designing scalable backend architectures, building event-driven systems,
 ## 🛠️ Tech Stack
 
 **Languages**
-- Golang, C++, Java, SQL
+- Golang, C++, Java, C, Python, Rust
 
 **Backend Development**
 - Go, Gin, REST APIs
@@ -25,6 +25,7 @@ I enjoy designing scalable backend architectures, building event-driven systems,
 - Event-Driven Architecture
 - Worker Pool Architecture
 - JWT Authentication & RBAC
+- gRPC, webhooks, websockets
 
 **Databases & Caching**
 - PostgreSQL
@@ -66,7 +67,7 @@ A backend system designed to manage stock rewards and trading workflows.
 
 🔗 [View Project](https://github.com/sam-codes10/stocky-trade)
 
-### 2. Brokerage Engine – FinTech Backend
+### 2. Brokerage Engine – Pocketful FinTech Backend
 **Golang | PostgreSQL | Redis | Kafka**
 
 A brokerage engine for managing brokerage plans and calculating charges across trading segments.
